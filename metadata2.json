@@ -1,7 +1,7 @@
 {
-  "name": "Misaka",
-  "symbol": "MISAKA",
-  "description": "post-quantum, DAG network designed to improve resilience against both hash-power and stake-majority attack risks through hybrid PoW and PoS mechanisms.",
+  "name": "LLMarket",
+  "symbol": "LMC",
+  "description": "LLMarket (LMC) is the Solana SPL token for the LLMarket ecosystem. LLMarket Network is an independent post-quantum Layer 1 built on a BlockDAG. Its Proof of AI LLM Work (PALW) design uses LLM inference as consensus work and verifies claims before protocol settlement. The public testnet is live and mainnet is in development. Network: https://misakachain.com/ | Testnet explorer: https://misakascan.com/ | AI model marketplace: https://misakaoptions.com/",
   "image": "https://raw.githubusercontent.com/MISAKA-BTC/MISAKA/main/MISAKA.png",
   "external_url": "https://misakachain.com",
   "properties": {
